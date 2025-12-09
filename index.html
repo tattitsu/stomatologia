@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Улыбка - Семейная стоматология</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <img src="logo.png" alt="Улыбка - Семейная стоматология">
+                    </div>
+                    <div class="logo-text">
+                        <h1>Улыбка</h1>
+                        <p class="logo-subtitle">Семейная стоматология</p>
+                    </div>
+                </div>
+                
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <nav class="nav-menu" id="navMenu">
+                    <ul>
+                        <li><a href="#home" class="nav-link active">Главная</a></li>
+                        <li><a href="#services" class="nav-link">Услуги</a></li>
+                        <li><a href="#doctors" class="nav-link">Врачи</a></li>
+                        <li><a href="#reviews" class="nav-link">Отзывы</a></li>
+                        <li><a href="#appointment" class="nav-link">Запись</a></li>
+                        <li><a href="#contact" class="nav-link">Контакты</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="header-contacts">
+                    <div class="phone">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <a href="tel:+78001234567" class="phone-number">8 (800) 123-45-67</a>
+                            <p class="phone-text">Звонок бесплатный</p>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary appointment-btn" id="appointmentBtn">
+                        <i class="fas fa-calendar-check"></i> Запись онлайн
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Главный экран -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h2 class="hero-title">Стоматология для всей семьи</h2>
+                    <p class="hero-subtitle">Комфортное лечение, добрые врачи и атмосфера, где не страшно. От первого зубика до ослепительной улыбки.</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary btn-large" id="heroAppointmentBtn">
+                            <i class="fas fa-calendar-alt"></i> Записаться на прием
+                        </button>
+                        <a href="#contact" class="btn btn-secondary btn-large">
+                            <i class="fas fa-map-marker-alt"></i> Найти клинику
+                        </a>
+                    </div>
+                    <div class="hero-features">
+                        <div class="feature">
+                            <i class="fas fa-heartbeat"></i>
+                            <span>Лечение без боли</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-baby"></i>
+                            <span>Принимаем с 1 года</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-award"></i>
+                            <span>Опытные врачи</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Гарантия на лечение</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-container">
+                        <img src="5.jpg" alt="Семейная стоматология Улыбка">
+                        <div class="floating-icon" id="floatingIcon1">
+                            <i class="fas fa-tooth"></i>
+                        </div>
+                        <div class="floating-icon" id="floatingIcon2">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="floating-icon" id="floatingIcon3">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Наши услуги</h2>
+            <p class="section-subtitle">Полный спектр стоматологических услуг для детей и взрослых</p>
+            
+            <div class="services-grid">
+                <!-- Первая строка -->
+                <div class="service-item" data-aos="fade-up">
+                    <div class="service-image">
+                         <img src="7.jpg" alt="Детская стоматология">
+                    </div>
+                    <div class="service-content">
+                        <h3>Детская стоматология</h3>
+                        <p>Лечение, адаптация и профилактика для маленьких пациентов. Создаем дружелюбную атмосферу, используем игровые методики.</p>
+                        <div class="service-price">от 1 500 ₽</div>
+                        <button class="btn btn-outline details-btn" data-service="kids">Подробнее</button>
+                    </div>
+                </div>
+                
+                <div class="service-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-image">
+                         <img src="11.jpg" alt="Гигиена и чистка">
+                    </div>
+                    <div class="service-content">
+                        <h3>Гигиена и чистка</h3>
+                        <p>Профессиональная гигиена полости рта, удаление зубного камня, отбеливание. Используем ультразвук и технологию AirFlow.</p>
+                        <div class="service-price">от 3 500 ₽</div>
+                        <button class="btn btn-outline details-btn" data-service="hygiene">Подробнее</button>
+                    </div>
+                </div>
+                
+                <div class="service-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-image">
+                         <img src="8.jpg" alt="Лечение кариеса">
+                    </div>
+                    <div class="service-content">
+                        <h3>Лечение кариеса</h3>
+                        <p>Современное лечение кариеса любой сложности с гарантией качества. Используем микроскоп и цифровую диагностику.</p>
+                        <div class="service-price">от 4 500 ₽</div>
+                        <button class="btn btn-outline details-btn" data-service="caries">Подробнее</button>
+                    </div>
+                </div>
+                
+                <!-- Вторая строка -->
+                <div class="service-item" data-aos="fade-up">
+                    <div class="service-image">
+                        <img src="9.jpg" alt="Имплантация">
+                    </div>
+                    <div class="service-content">
+                        <h3>Имплантация зубов</h3>
+                        <p>Восстановление утраченных зубов с использованием современных имплантов. Гарантия на импланты, минимальный срок службы - 10 лет.</p>
+                        <div class="service-price">от 35 000 ₽</div>
+                        <button class="btn btn-outline details-btn" data-service="implantation">Подробнее</button>
+                    </div>
+                </div>
+                
+                <div class="service-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-image">
+                       <img src="10.jpg" alt="Брекеты">
+                    </div>
+                    <div class="service-content">
+                        <h3>Исправление прикуса</h3>
+                        <p>Брекеты, элайнеры и другие методы исправления прикуса у детей и взрослых. Индивидуальный план лечения для каждого пациента.</p>
+                        <div class="service-price">от 50 000 ₽</div>
+                        <button class="btn btn-outline details-btn" data-service="braces">Подробнее</button>
+                    </div>
+                </div>
+                
+                <div class="service-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-image">
+                       <img src="12.jpg" alt="Виниры">
+                    </div>
+                    <div class="service-content">
+                        <h3>Эстетическая стоматология</h3>
+                        <p>Виниры, реставрация, отбеливание для создания идеальной улыбки. Используем цифровое моделирование и 3D-визуализацию.</p>
+                        <div class="service-price">от 15 000 ₽</div>
+                        <button class="btn btn-outline details-btn" data-service="esthetic">Подробнее</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Врачи -->
+    <section class="doctors" id="doctors">
+        <div class="container">
+            <h2 class="section-title">Наши врачи</h2>
+            <p class="section-subtitle">Профессионалы с большим опытом и любовью к своему делу</p>
+            
+            <div class="doctors-slider">
+                <div class="doctors-container">
+                    <div class="doctor-card" data-aos="fade-up">
+                        <div class="doctor-photo">
+                            <img src="1.png" alt="Анна Смирнова">
+                            <div class="doctor-experience">
+                                <i class="fas fa-award"></i>
+                                <span>10 лет опыта</span>
+                            </div>
+                        </div>
+                        <div class="doctor-info">
+                            <h3>Анна Смирнова</h3>
+                            <p class="specialty">Детский стоматолог</p>
+                            <p class="description">Специалист по работе с детьми. Создает дружелюбную атмосферу для маленьких пациентов.</p>
+                            <div class="doctor-features">
+                                <span><i class="fas fa-graduation-cap"></i> Высшая категория</span>
+                                <span><i class="fas fa-star"></i> 4.9/5</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="doctor-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="doctor-photo">
+                            <img src="2.png" alt="Игорь Петров">
+                            <div class="doctor-experience">
+                                <i class="fas fa-award"></i>
+                                <span>15 лет опыта</span>
+                            </div>
+                        </div>
+                        <div class="doctor-info">
+                            <h3>Игорь Петров</h3>
+                            <p class="specialty">Врач-терапевт</p>
+                            <p class="description">Специалист по лечению кариеса и сохранению зубов. Работает с тревожными пациентами.</p>
+                            <div class="doctor-features">
+                                <span><i class="fas fa-graduation-cap"></i> Кандидат наук</span>
+                                <span><i class="fas fa-star"></i> 4.8/5</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="doctor-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="doctor-photo">
+                            <img src="3.jpg" alt="Елена Ковалева">
+                            <div class="doctor-experience">
+                                <i class="fas fa-award"></i>
+                                <span>12 лет опыта</span>
+                            </div>
+                        </div>
+                        <div class="doctor-info">
+                            <h3>Елена Ковалева</h3>
+                            <p class="specialty">Врач-ортодонт</p>
+                            <p class="description">Специалист по исправлению прикуса у детей и взрослых. Работает с брекетами и элайнерами.</p>
+                            <div class="doctor-features">
+                                <span><i class="fas fa-graduation-cap"></i> Высшая категория</span>
+                                <span><i class="fas fa-star"></i> 4.9/5</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="doctor-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="doctor-photo">
+                            <img src="4.jpg" alt="Сергей Волков">
+                            <div class="doctor-experience">
+                                <i class="fas fa-award"></i>
+                                <span>18 лет опыта</span>
+                            </div>
+                        </div>
+                        <div class="doctor-info">
+                            <h3>Сергей Волков</h3>
+                            <p class="specialty">Врач-хирург</p>
+                            <p class="description">Специалист по имплантации и сложному удалению. Опыт работы с самыми сложными случаями.</p>
+                            <div class="doctor-features">
+                                <span><i class="fas fa-graduation-cap"></i> Доктор наук</span>
+                                <span><i class="fas fa-star"></i> 4.9/5</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="slider-controls">
+                    <button class="slider-btn prev-btn">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="slider-btn next-btn">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <h2 class="section-title">Отзывы наших пациентов</h2>
+            <p class="section-subtitle">Что говорят о нас пациенты и их семьи</p>
+            
+            <div class="reviews-grid">
+                <div class="review-card" data-aos="zoom-in">
+                    <div class="review-header">
+                        <div class="review-author">
+                            <div class="author-avatar">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                            <div class="author-info">
+                                <h4>Марина Иванова</h4>
+                                <p>Мама двоих детей</p>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>5.0</span>
+                        </div>
+                    </div>
+                    <div class="review-content">
+                        <p>"Водим детей с 3 лет. Врачи находят подход к каждому ребенку. Сын, который раньше боялся стоматологов, теперь сам просится на осмотр! Спасибо за ваше терпение и профессионализм."</p>
+                    </div>
+                    <div class="review-date">
+                        <i class="far fa-calendar"></i> 15 октября 2023
+                    </div>
+                </div>
+                
+                <div class="review-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="review-header">
+                        <div class="review-author">
+                            <div class="author-avatar">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                            <div class="author-info">
+                                <h4>Александр Петров</h4>
+                                <p>Постоянный пациент</p>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.5</span>
+                        </div>
+                    </div>
+                    <div class="review-content">
+                        <p>"Лечил зубы в нескольких клиниках, но здесь наконец-то нашел "своего" врача. Лечение проходит без боли, все объясняют, показывают на мониторе. Цены адекватные, атмосфера приятная."</p>
+                    </div>
+                    <div class="review-date">
+                        <i class="far fa-calendar"></i> 8 ноября 2023
+                    </div>
+                </div>
+                
+                <div class="review-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="review-header">
+                        <div class="review-author">
+                            <div class="author-avatar">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                            <div class="author-info">
+                                <h4>Екатерина Семенова</h4>
+                                <p>Ставила брекеты</p>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>5.0</span>
+                        </div>
+                    </div>
+                    <div class="review-content">
+                        <p>"Носила брекеты 1,5 года у Елены Ковалевой. Результат превзошел все ожидания! Врач очень внимательная, на каждом этапе консультировала, отвечала на все вопросы. Теперь у меня идеальная улыбка!"</p>
+                    </div>
+                    <div class="review-date">
+                        <i class="far fa-calendar"></i> 22 ноября 2023
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Запись на прием -->
+    <section class="appointment-section" id="appointment">
+        <div class="container">
+            <div class="appointment-content">
+                <div class="appointment-image" data-aos="fade-right">
+                    <img src="6.jpg" alt="Запись на прием">
+                    <div class="image-overlay">
+                        <h3>С заботой о вашей улыбке</h3>
+                        <p>Современное оборудование и комфортные условия</p>
+                    </div>
+                </div>
+                
+                <div class="appointment-form" data-aos="fade-left">
+                    <h2 class="form-title">Запись на прием</h2>
+                    <p class="form-subtitle">Заполните форму и мы свяжемся с вами в течение 15 минут</p>
+                    
+                    <form id="appointmentForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Ваше имя" required>
+                            <i class="fas fa-user"></i>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder="Ваш телефон" required>
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        
+                        <div class="form-group">
+                            <select id="service" required>
+                                <option value="">Выберите услугу</option>
+                                <option value="kids">Детская стоматология</option>
+                                <option value="hygiene">Гигиена и чистка</option>
+                                <option value="caries">Лечение кариеса</option>
+                                <option value="implantation">Имплантация зубов</option>
+                                <option value="braces">Исправление прикуса</option>
+                                <option value="esthetic">Эстетическая стоматология</option>
+                                <option value="consult">Консультация</option>
+                                <option value="other">Другое</option>
+                            </select>
+                            <i class="fas fa-stethoscope"></i>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="date" id="date" required>
+                            <i class="fas fa-calendar-day"></i>
+                        </div>
+                        
+                        <div class="form-group">
+                            <select id="time">
+                                <option value="">Удобное время</option>
+                                <option value="9-12">9:00 - 12:00</option>
+                                <option value="12-15">12:00 - 15:00</option>
+                                <option value="15-18">15:00 - 18:00</option>
+                                <option value="18-21">18:00 - 21:00</option>
+                            </select>
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" placeholder="Дополнительные пожелания или комментарии"></textarea>
+                            <i class="fas fa-comment"></i>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class="fas fa-paper-plane"></i> Записаться на прием
+                        </button>
+                        
+                        <p class="form-note">
+                            <i class="fas fa-shield-alt"></i> Ваши данные защищены и не будут переданы третьим лицам
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Контакты</h2>
+            <p class="section-subtitle">Приходите к нам или звоните в удобное время</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Наш адрес</h3>
+                            <p>г. Москва, ул. Семейная, д. 15</p>
+                            <p class="small">(вход со двора, рядом с парком "Семейный")</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Телефон</h3>
+                            <p><a href="tel:+78001234567" class="phone-link">8 (800) 123-45-67</a></p>
+                            <p class="small">Звонок бесплатный по всей России</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Режим работы</h3>
+                            <p>Пн-Пт: <strong>9:00 - 21:00</strong></p>
+                            <p>Сб: <strong>10:00 - 18:00</strong></p>
+                            <p>Вс: <strong>10:00 - 16:00</strong></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p><a href="mailto:info@usmilea.ru" class="email-link">info@usmilea.ru</a></p>
+                            <p class="small">Отвечаем в течение дня</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-social">
+                        <h3>Мы в соцсетях</h3>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon" title="ВКонтакте">
+                                <i class="fab fa-vk"></i>
+                            </a>
+                            <a href="#" class="social-icon" title="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="social-icon" title="Telegram">
+                                <i class="fab fa-telegram"></i>
+                            </a>
+                            <a href="#" class="social-icon" title="WhatsApp">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-map">
+                    <div id="yandex-map" style="width: 100%; height: 400px;">
+                        <div style="background: #f5f5f5; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; border-radius: 15px;">
+                            <div style="text-align: center; padding: 20px;">
+                                <i class="fas fa-map-marked-alt" style="font-size: 60px; color: #5BC0BE; margin-bottom: 20px;"></i>
+                                <h3 style="color: #333; margin-bottom: 10px;">Яндекс Карта</h3>
+                                <p style="color: #666;">г. Москва, ул. Семейная, д. 15</p>
+                                <button class="btn btn-outline" id="openMapBtn" style="margin-top: 15px;">
+                                    <i class="fas fa-directions"></i> Построить маршрут
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo">
+                        <div class="logo-icon">
+                            <img src="logo.png" alt="Улыбка - Семейная стоматология">
+                        </div>
+                        <div class="logo-text">
+                            <h2>Улыбка</h2>
+                            <p class="logo-subtitle">Семейная стоматология</p>
+                        </div>
+                    </div>
+                    <p class="footer-tagline">Ваша семейная улыбка — наша забота!</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h3>Услуги</h3>
+                        <ul>
+                            <li><a href="#services" class="service-link">Детская стоматология</a></li>
+                            <li><a href="#services" class="service-link">Лечение зубов</a></li>
+                            <li><a href="#services" class="service-link">Имплантация</a></li>
+                            <li><a href="#services" class="service-link">Исправление прикуса</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h3>Клиника</h3>
+                        <ul>
+                            <li><a href="#doctors">Наши врачи</a></li>
+                            <li><a href="#reviews">Отзывы</a></li>
+                            <li><a href="#contact">Контакты</a></li>
+                            <li><a href="#appointment">Запись на прием</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h3>Информация</h3>
+                        <ul>
+                            <li><a href="#" class="modal-link" data-modal="license">Лицензия</a></li>
+                            <li><a href="#" class="modal-link" data-modal="insurance">Страхование</a></li>
+                            <li><a href="#" class="modal-link" data-modal="privacy">Политика конфиденциальности</a></li>
+                            <li><a href="#" class="modal-link" data-modal="terms">Договор оферты</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="trust-badges">
+                    <div class="badge">
+                        <i class="fas fa-file-contract"></i>
+                        <span>Лицензия № ЛО-77-01-012345</span>
+                    </div>
+                    <div class="badge">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Страхование ДМС</span>
+                    </div>
+                    <div class="badge">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <span>Гарантия качества</span>
+                    </div>
+                </div>
+                
+                <div class="copyright">
+                    <p>© 2023 Семейная стоматология "Улыбка". Все права защищены.</p>
+                    <p class="small">ИНН 1234567890, ОГРН 1234567890123</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальные окна для услуг -->
+    <div class="modal" id="serviceModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-body" id="modalBody">
+                <!-- Контент будет загружен динамически -->
+            </div>
+        </div>
+    </div>
+    
+    <!-- Модальные окна для документов -->
+    <div class="modal" id="documentModal">
+        <div class="modal-content modal-lg">
+            <button class="modal-close" id="docModalClose">&times;</button>
+            <div class="modal-body" id="docModalBody">
+                <!-- Контент будет загружен динамически -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Уведомление об успешной записи -->
+    <div class="success-notification" id="successNotification">
+        <div class="notification-content">
+            <div class="notification-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <div class="notification-text">
+                <h4>Вы успешно записаны!</h4>
+                <p>Заявка №<span id="appointmentNumber">000000</span> принята.</p>
+                <p>Мы свяжемся с вами в течение 15 минут.</p>
+            </div>
+            <button class="notification-close" id="notificationClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+    </div>
+    
+    <!-- Кнопка наверх -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
